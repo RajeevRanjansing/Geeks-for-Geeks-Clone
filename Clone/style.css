@@ -1,0 +1,266 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.main_container{
+    width:100%;
+    background-color: lightblue;
+    height:15vh;
+    display: flex;
+}
+
+/* ------geekslogo------- */
+
+.logo{
+    height:100%;
+    width:15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logoSection{
+    background-image: url("logo.svg");
+    background-size: cover;
+    height:65%;
+    width:60%;
+}
+
+
+/* ---------options------- */
+
+.options{
+    width:60%;
+    display: flex;
+    align-items: center;
+
+}
+
+.option{
+    height:60%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width:100%;
+}
+
+.optionsMenu{
+    height:40%;
+}
+
+.optionsMenu p{
+    font-size: 1.4rem;
+}
+
+.optionsMenu p:hover{
+    border-bottom: 2px solid red;
+    cursor: pointer;
+}
+
+/* -----signin button------- */
+
+.signin{
+    width:25%;
+    height:100%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.sign{
+    height:40%;
+    width:100%;
+    display:flex;
+    justify-content: right;
+    align-items: center;
+    
+}
+
+.SignInButton{
+    width:50%;
+    height:80%;
+    color:white;
+    font-size: 1.1rem;
+    cursor: pointer;
+    border-radius: 10px;
+    background-color: black;
+    margin-right: 20px;
+}
+
+.main_division{
+    width:100%;
+    display: flex;
+    background: linear-gradient(to bottom, seagreen,white);
+    padding-top: 10vh;
+}
+
+.EarnAnd{
+    width:50%;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.enroll p{
+    cursor: pointer;
+}
+
+.SearchBar{
+    width:50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.SearchBar input{
+    width:50%;
+    height:6vh;
+    padding-left: 5px;
+}
+
+.division{
+    width:100%;
+    display: flex;
+    justify-content: center;
+}
+
+.division1{
+    width:80%;
+    height:30vh;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10vh;
+}
+
+.div1{
+    background-image: url("dayChallenge.png");
+    background-size: cover;
+    width:50%;
+    height:100%;
+    border:1px solid black;
+    border-radius: 10px;
+}
+
+.div2{
+    height:100%;
+    width:40%;
+    border:6px solid black;
+    border-radius: 10px;
+}
+
+.div2 video{
+    height:100%;
+    width:100%;
+}
+
+.PopularNow{
+    width:100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 7vh;
+}
+
+.popular{
+    width:80%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.txt p, .category p{
+    font-size: 1.3rem;
+}
+
+#viewAll{
+    cursor: pointer;
+}
+
+.Coursedetail{
+    width:100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 5vh;
+}
+
+.course{
+    width:80%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.techinterview{
+    width:22%;
+    border:1px solid black;
+    height:61vh;
+    cursor: pointer;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    
+}
+
+.interviewImage{
+    background-image: url("tech_interview.png");
+    background-size: cover;
+    width:100%;
+    height:25vh;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.details{
+    height:25vh;
+}
+
+.techinterview p{
+    padding-left: 0.8rem;
+    padding-top: 2rem;
+}
+
+.btn{
+    margin-bottom: 2px;
+    background-color: lightgray;
+    height:10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn button{
+    width:60%;
+    height:50%;
+    background-color: yellow;
+    border:none;
+    cursor:pointer;
+}
+
+.javaDevelopment{
+    background-image: url("JBDL1.webp");
+    background-size: cover;
+    width:100%;
+    height:25vh;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.dataAnalytics{
+    background-image: url("da.webp");
+    background-size: cover;
+    width:100%;
+    height:25vh;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.courseCategory{
+    width:100%;
+    display: flex;
+    justify-content: center;
+    height:7vh;
+    margin-top: 7vh;
+    align-items: center;
+}
+
+.category{
+    width:80%;
+}
