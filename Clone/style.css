@@ -5,7 +5,7 @@
 }
 
 .main_container{
-    width:100%;
+    width:100vw;
     background-color: lightblue;
     height:15vh;
     display: flex;
@@ -176,7 +176,7 @@
     cursor: pointer;
 }
 
-.Coursedetail{
+.Coursedetail, .different_tech{
     width:100%;
     display: flex;
     justify-content: center;
@@ -187,11 +187,12 @@
     width:80%;
     display: flex;
     justify-content: space-between;
+    /* border:1px solid black; */
 }
 
 .techinterview{
     width:22%;
-    border:1px solid black;
+    /* border:1px solid black; */
     height:61vh;
     cursor: pointer;
     border-top-left-radius: 10px;
@@ -234,6 +235,10 @@
     cursor:pointer;
 }
 
+.tech1 h2{
+    font-size: 1.3rem;
+}
+
 .javaDevelopment{
     background-image: url("JBDL1.webp");
     background-size: cover;
@@ -264,3 +269,168 @@
 .category{
     width:80%;
 }
+
+.devopsEng{
+    background-image: url("devops_engineering.webp");
+    background-size: cover;
+    width:100%;
+    height:25vh;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.tech1{
+    min-height:23vh;
+    width:40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    margin-bottom: 3vh;
+    color:white;
+}
+
+.tech{
+    width:80%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.tech1 button{
+    margin-top: 2vh;
+    width:30%;
+    min-height: 5vh;
+}
+
+.DSA{
+    background:linear-gradient(to right,rgb(59,89,152),rgb(123,153,216))
+}
+
+.webdev{
+    background:linear-gradient(to right bottom,rgb(168,92,92),rgb(232,156,156))
+}
+
+.Ai{
+    background:linear-gradient(to right bottom,rgb(90,133,96),rgb(154,197,160))
+}
+
+.ml{
+    background:linear-gradient(to right bottom,rgb(125,107,168),rgb(189,171,232))
+}
+
+.python{
+    background:linear-gradient(to right bottom,rgb(184,131,74),rgb(248,195,138))
+}
+
+.java{
+    background: linear-gradient(to right bottom,rgb(168,102,125),rgb(232,166,189));
+}
+
+.SystemDesign{
+    background: linear-gradient(to right bottom,rgb(90,156,160),rgb(154,220,224));
+}
+
+.DevOps{
+    background: linear-gradient(to right bottom,rgb(168,160,90),rgb(232,224,154));
+}
+
+.language{
+    background: linear-gradient(to right bottom,rgb(107,114,128),rgb(171,178,192));
+}
+
+.subjects{
+    background: linear-gradient(to right bottom,rgb(156,93,93),rgb(220,157,157));
+}
+
+.PracticeDSA{
+    background: linear-gradient(to right bottom,rgb(93,107,168),rgb(157,171,232));
+}
+
+.interviewPreparation{
+    background: linear-gradient(to right bottom,rgb(96,168,112),rgb(160,232,176));
+}
+
+.databases{
+    background: linear-gradient(to right bottom,rgb(109,107,168),rgb(173,171,232));
+}
+
+.SoftwareTools{
+    background: linear-gradient(to right bottom,rgb(168,96,96),rgb(232,160,160));
+}
+
+.footerSection{
+    width:100%;
+    height:auto;
+}
+
+.footSection{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.foot1{
+    width:20%;
+}
+
+.foot2 ul li{
+    list-style: none;
+    font-family: var(--font-secondary);
+    cursor: pointer;
+}
+
+.foot2 h3{
+    color:green;
+}
+
+.footer_logo{
+    background-image: url("gfgFooterLogo.png");
+    background-size: cover;
+}
+
+.mapAddress{
+    display: flex;
+    justify-content: space-between;
+}
+
+.map_logo{
+    background-image:url("map.svg");
+    background-size: cover;
+    height:100%;
+    width:16%;
+   
+}
+
+.Address, .AddSection{
+    width:81%;
+    display: flex;
+    align-items: center;
+}
+
+.Address p{
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.AddressSection{
+    width:100%;
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 2vh;
+}
+
+.gfgFooter{
+    border-top:1px solid black;
+    margin-bottom: 3vh;
+    margin-top: 1vh;
+}
+
+.gfg{
+    padding-top: 5px;
+    padding-left: 25px;
+}
+
+
+
